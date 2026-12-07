@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Caacupe+One&family=Caveat:wght@400..700&family=Oi&display=swap');
+
 *{
     box-sizing: border-box;
     padding: 0;
@@ -6,12 +8,14 @@
 
 body{
     background-color: #dce8c8;
-   background-image: url('Green_back.jpeg');
+   background-image: url('aura.jpeg');
    background-repeat: no-repeat;
    background-position: center center;
    background-attachment: fixed;
    background-size: cover;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: "Caacupe One", sans-serif;
+   color: #02350b;
+   text-align: center;
    margin: 0; 
    min-height: 100vh;
    line-height: 1.6;
@@ -35,7 +39,9 @@ nav{
     justify-content: flex-end;
     gap: 10px;
     padding: 20px 20px 0;
-    background-color: #9cb77b;
+    background-image: url('cute_plaid.jpeg');
+    background-size: cover;
+    background-position: center;
 }
 
 nav a{
@@ -47,6 +53,7 @@ nav a{
     border-radius: 15px 15px 0 0;
     text-decoration: none;
     font-weight: bold;
+    font-size: medium;
     transition: background-color 0.3s ease;
 }
 
@@ -85,9 +92,12 @@ nav a:hover{
 }
 
 h1{
-    font-size: 40px;
-   line-height:1.2;
-   margin-bottom: 10px;
+    font-family: "Oi",serif;
+    font-size: 65px;
+    font-weight: 400;
+    color: #fb7a9a;
+   line-height:1.1;
+   margin-bottom: 15px;
 }
 
 section{
@@ -100,8 +110,13 @@ section{
 }
 
 h2{
-    background-color: #edf0cf;
-    font-size: 24px;
+    background-image: url('cute_polka.jpeg');
+    background-position: center;
+    background-size: cover;
+    font-family: "Oi",serif;
+    font-size: 30px;
+    font-weight: 100;
+    color: #6c0121;
     border: 2px solid #aab77a;
     margin-bottom: 15px;
     padding: 8px 15px;
@@ -156,14 +171,14 @@ h2{
     display: inline-block;
     text-decoration: none;
     color: #02350b;
-    background-color: #65734d;
+    background-color: #fda4b7;
     padding: 10px;
     border-radius: 8px;
     text-align: center;
     transition: background-color 0.3s ease;
 }
 .project a:hover{
-    background-color: #435652;
+    background-color: #f56387;
 }
 
 #contact p{
@@ -172,7 +187,9 @@ h2{
 }
 
 footer{
-    background-color: #9cb77b;
+    background-image: url('cute_plaid.jpeg');
+    background-size: cover;
+    background-position: center;
     border-top: 2px solid #65734d;
     padding: 20px;
     text-align: center;
